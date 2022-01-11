@@ -18,3 +18,17 @@ DIY Projects found:
 | 2.| Cup crusher|https://youtu.be/IYeq2_G4_7U|
 | 3.| Can crusher|https://dorecycling.com/blog/2015/01/26/can-crusher-manufacturing-materials/|
 | 4.| Automatic Pneumatic Operated Waste Can Crusher Machine|https://learnmech.com/automatic-pneumatic-operated-waste-can-crusher-machine/|
+
+COMPONENTS LIST : 
+1. Pneumatic cylinder Can
+2. Solenoid valve
+3. metal sensor
+4. Conveyor
+5. Belt
+6. Rollers
+7. Battery
+7. Frame body
+
+WORKING PRINCIPLE : 
+
+* The compressed air from the compressor is used as the force medium for this operation. There is pneumatic Single acting cylinder, Control valve and Compressed air used .The arm from the compressor enters to the control Valve. The controlled air from the control valve enters to the Pneumatic Actuator. In one position air enter to the cylinder and pusses the piston, so that the Can Crushing stroke is obtained. 
