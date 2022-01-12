@@ -1,0 +1,19 @@
+9
+# 2.1 Question and Answer 
+|Sl.NO|Questions|Answers|Obejective/Function/Constraint|
+|-----|---------|-------|------------------------------|
+|1|What should be cost the of machine?|4000|Constraint|
+|2|What should be the size of the machine?|2ftX2ftX2ft|Constraint|
+|3|should the machine be automatic or semiautomatic?|semiautomatic|Objective|
+|4|Should it be portable?|yes|Objective|
+|5|What should be the size of cups to be crushed?|4-8cm|Constraint|
+|6|What should be the weight of the machine?|Light weight|Objective|
+|7|What quantity of cups should be crushed at once?|only one|Constraint|
+|8|Whether the cups should be flattened or turned into pieces?|Flattened|Function|
+|9|Should it be eco friendly?| Yes|Objective|
+|10|What should be the Aesthetic of the machine?|Aesthetically pleasing|Objective|
+|11|Where should the crushed cups to be collected?|collected in a bag|Objective|
+|12|Should it alert after completion?|No|Function|
+|13|What type of power supply it needs?| Electricity and Battery|Objective|
+|14|Which type of material should be machine made of?|Light weight material|Objective|
+|15|How many hours should the machine work continuously?|minimum 1 hour|Constraint|
