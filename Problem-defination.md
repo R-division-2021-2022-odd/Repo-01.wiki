@@ -3,7 +3,7 @@
 |Sl.NO|Questions|Answers|Obejective/Function/Constraint|
 |-----|---------|-------|------------------------------|
 |1|What should be cost the of machine?|Rs 4000|Constraint|
-|2|What should be the size of the machine?|2ftX2ftX2ft|Constraint|
+|2|What should be the size of the machine?|2ft x 2ft x 2ft|Constraint|
 |3|should the machine be automatic or semiautomatic?|semiautomatic|Objective|
 |4|Should it be portable?|yes|Objective|
 |5|What should be the size of cups to be crushed?|4-8cm|Constraint|
