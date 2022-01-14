@@ -1,4 +1,4 @@
-# PROBLEM DEFINATION 
+# PROBLEM DEFINITION 
 |Sl.NO|Questions|Answers|Obejective/Function/Constraint|
 |-----|---------|-------|------------------------------|
 |1|What should be cost the of machine?|Rs 4000|Constraint|
