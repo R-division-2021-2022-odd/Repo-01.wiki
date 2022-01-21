@@ -1,5 +1,5 @@
-# Name:Aman kotagi
-# Roll NO :1815
+ Name:Aman kotagi
+Roll NO :1815
 
 |SLNO|Mechanism|Mechanism Description|
 |----|---------|---------------------|
