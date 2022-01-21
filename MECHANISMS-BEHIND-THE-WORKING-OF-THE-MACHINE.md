@@ -1,3 +1,6 @@
+# Name:Aman kotagi
+# Roll NO :1815
+
 |SLNO|Mechanism|Mechanism Description|
 |----|---------|---------------------|
 |1|Feeder mechanism|This mechanism can be used to move the crushed cups|
