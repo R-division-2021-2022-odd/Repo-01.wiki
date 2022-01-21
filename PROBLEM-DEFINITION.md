@@ -16,7 +16,7 @@
 |13|What type of power supply it needs?| Electricity and Battery|Objective|
 |14|Which type of material should be machine made of?|Light weight material|Objective|
 |15|How many hours should the machine work continuously?|minimum 1 hour|Constraint|
-|16|should the machine start by liver or a button|Liver||Objective|
+|16|should the machine start by liver or a button|Liver|Objective|
 
 # OBJECTIVES
 1. The Machine should perform the process of crushing the paper cup Semiautomatically. 
@@ -28,3 +28,8 @@
 7. The Power supply of machine should be either battery\electricity.
 #Problem Definition version 1.1
 # FUNCTIONS 
+1. Intake of the cups.
+2. Move the paper cups towards the crusher.
+3. Crush the paper cups.
+4. Move the crushed cups towards the container.
+5. Alert after the completion of work.
