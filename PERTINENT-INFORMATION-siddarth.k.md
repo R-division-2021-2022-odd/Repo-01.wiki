@@ -27,7 +27,7 @@ COMPONENTS LIST :
 5. Belt
 6. Rollers
 7. Battery
-7. Frame body
+7. Frame body.
 
 WORKING PRINCIPLE : 
 
