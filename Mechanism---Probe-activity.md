@@ -7,7 +7,7 @@ Team 1
 Function : Moving the cups.
 
 |SL. No.|Mechanism|Mechanism description|Mechanism working|
-|-----|--------------|---------------------------|-----------------------------|
+|---|-----|-------|---------------|
 |1.|Scissor linkage mechanism|Linkages may be constructed from open chains, closed chains, or a combination of open and closed chains. Each link in a chain is connected by a joint to one or more other links.|![Linkage mechanism](https://upload.wikimedia.org/wikipedia/commons/c/ce/Pantograph_Mirror.gif)|
 |2.|Slider-crank mechanism|If we pull the crank of this mechanism then it transfers rotary motion into translation.|![Slider mechanism](http://mw.concord.org/modeler1.3/mirror/mechanics/SliderCrank.gif)|
 |3.|Feeder Mechanism|Feeder mechanism uses mechanical vibrations and centrifugal force to move parts along a conveying track to an assembly, shipping, inspection line, and other operations.|![Feeder Mechanism](https://i.makeagif.com/media/1-19-2022/nT_cQz.gif)|
